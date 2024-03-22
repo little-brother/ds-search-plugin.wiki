@@ -2,7 +2,7 @@
 1. Open `Package Center` and install `Docker`.
 2. Install Tor-proxy (optional)
    * Run Docker, open `Registry`, input `tor-bridges-proxy` and download an image.
-   * Run the image with `Advanced Settings`: on `Port Settings`-tab change `Auto` with corresponding values from `Container Port`.
+   * Run the image with `Advanced Settings`: on `Port Settings`-tab change `Auto` with corresponding values from `Container Port` column.
    * After run, open `Container` > (choose the container) `Details` > `Log` and copy a password. Then open `http://ip-NAS:9151`, input the password and appent Tor bridges that you can obtain by request a bot https://t.me/GetBridgesBot. After `Save & Apply` click, the container will stop. You need to restart it again. You should verify that Tor is connected. Otherwise, try another bridges.
 You can check the container by a command `curl --socks5-hostname ip-NAS:9150 https://rutracker.org`.<br><br>
 You can find more info [on a homepage](https://github.com/zerolabnet/tor-bridges-proxy).
