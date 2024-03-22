@@ -12,7 +12,7 @@ You can find more info [on a homepage](https://github.com/zerolabnet/tor-bridges
 
 ## How to build
 ### rutracker.dlm
-dlm-файл is a .tar.gz archive of [bt-rutracker](https://github.com/little-brother/ds-search-plugin/tree/main/bt-rutracker)-files. You can use [7z](https://www.7-zip.org/download.html) to make the archive.
+`rutracker.dlm` is a .tar.gz archive of [bt-rutracker](https://github.com/little-brother/ds-search-plugin/tree/main/bt-rutracker)-files. You can use [7z](https://www.7-zip.org/download.html) to make the archive.
 ```
 echo off
 del /Q rutracker
