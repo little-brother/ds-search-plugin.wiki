@@ -7,7 +7,7 @@
 You can check the container by a command `curl --socks5-hostname ip-NAS:9150 https://rutracker.org`. You can find more info [here](https://github.com/zerolabnet/tor-bridges-proxy).
 3. Download [Releases](https://github.com/little-brother/ds-search-plugin/releases/latest)-files.
 4. Install GET-proxy `lbgetproxy`: in Docker open `Image` > `Add` > `Add From File`, choose `lbgetproxy`and run container with `Advanced Settings`: on `Port Settings`-tab set `54321` for `80`-port and on `Environment`-tab set `PROXY_IP` as `ip`-your-NAS and `PROXY_PORT` as `9150`. Leave them blank if you don't need a proxy.
-5. Open Download Station settings > `BT Search` > `Add` > `rutracker.dlm` and set up login/password.
+5. Open Download Station settings > `BT Search` > `Add` > `rutracker.dlm` and set up login/password (validation doesn't work).
 
 ## How to build
 ### rutracker.dlm
