@@ -1,4 +1,4 @@
-## Installation on DSM
+## Installation on DSM 6.x
 1. Open `Package Center` and install `Docker`.
 2. Install Tor-proxy (optional)
    * Run Docker, open `Registry`, input `tor-bridges-proxy` and download an image.
